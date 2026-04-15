@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>
+        demo disease database
+    </title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
+<body>
+    <h1>disease database</h1>
+    <h2>DD</h2>
+    <form action="/search" , method="POST">
+        <input type="text" name="disease" placeholder="disease name">
+        <button type="submit">Search</button>
+    </form>
+</body>
+</html>

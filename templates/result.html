@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
+<body>
+    <h2>Search Results for "{{disease}}"</h2>
+    {% if results %}
+        {% for gene in results %}
+            <div class="card">
+                <h3>{{ gene.title }}</h3>
+                <p><strong>ID:</strong> {{ gene.id }}</p>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>No results found</p>
+    {% endif %}
+</body>
+</html>
